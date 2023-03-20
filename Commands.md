@@ -117,3 +117,12 @@ With `public` turned off:
 With `public` turned on:
 
 ![db_public](https://dawn.sh/schnosebot/db_public.png)
+
+# `/help`
+
+This command will display a help page as well as a drop-down menu with an entry for each command. If
+you click on one of the entries, it will load a help page specific to that command.
+
+![help](https://dawn.sh/schnosebot/help.png)
+
+![help_dropdown](https://dawn.sh/schnosebot/help_dropdown.png)
