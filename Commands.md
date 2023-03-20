@@ -276,3 +276,43 @@ This command will fetch the top 100 world record holders. You may specify the fo
 If the command is successful, the resulting output should look something like this:
 
 ![top](https://dawn.sh/schnosebot/top.png)
+
+# `/unfinished`
+
+This command will fetch all maps that you haven't finished yet in a particular mode. You may specify
+the following parameters:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+- `runtype`: `TP` / `PRO`
+  - If you don't specify this, the bot will default to `PRO`.
+- `tier`: any number from 1-7
+  - If you don't specify this, the bot will fetch maps for all tiers.
+- `player`: this can be any string. The bot will try its best to interpret it as something useful.
+  If you want to help it with that, specify one of the following:
+  - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
+  - a `Mention`, e.g. `@MyBestFriend`
+  - a player's name, e.g. `AlphaKeks`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+	database, see [`/setsteam`](commands#setsteam).
+
+If the command is successful, the resulting output should look something like this:
+
+![unfinished](https://dawn.sh/schnosebot/unfinished.png)
+
+# `/wr`
+
+This command will fetch the world record on a particular map. You are required to specify a
+`map_name` and may also specify the following options:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+
+If the command is successful, the resulting output should look something like this:
+
+![wr](https://dawn.sh/schnosebot/wr.png)
