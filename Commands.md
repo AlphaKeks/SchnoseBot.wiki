@@ -126,3 +126,13 @@ you click on one of the entries, it will load a help page specific to that comma
 ![help](https://dawn.sh/schnosebot/help.png)
 
 ![help_dropdown](https://dawn.sh/schnosebot/help_dropdown.png)
+
+# `/map`
+
+This command will fetch a bunch of useful information about a particular map. The information is a
+combination of the [GlobalAPI](https://kztimerglobal.com/swagger/index.html?urls.primaryName=V2),
+[n4vyn's](https://github.com/n4vyn) [KZ:GO API](https://kzgo.eu/) and my own
+[SchnoseAPI](https://github.com/AlphaKeks/SchnoseAPI). If anything seems incorrect, feel free to
+report it.
+
+![map](https://dawn.sh/schnosebot/map.png)
