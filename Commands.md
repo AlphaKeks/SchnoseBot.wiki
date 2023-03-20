@@ -1,24 +1,26 @@
 # Overview
 
-- [/apistatus](commands#apistatus)
-- [/bmaptop](commands#bmaptop)
-- [/bpb](commands#bpb)
-- [/btop](commands#btop)
-- [/bwr](commands#bwr)
-- [/db](commands#db)
-- [/help](commands#help)
-- [/map](commands#map)
-- [/maptop](commands#maptop)
-- [/mode](commands#mode)
-- [/nocrouch](commands#nocrouch)
-- [/pb](commands#pb)
-- [/random](commands#random)
-- [/recent](commands#recent)
-- [/report](commands#report)
-- [/setsteam](commands#setsteam)
-- [/top](commands#top)
-- [/unfinished](commands#unfinished)
-- [/wr](commands#wr)
+- [/apistatus](Commands#apistatus)
+- [/bmaptop](Commands#bmaptop)
+- [/bpb](Commands#bpb)
+- [/btop](Commands#btop)
+- [/bwr](Commands#bwr)
+- [/db](Commands#db)
+- [/help](Commands#help)
+- [/invite](Commands#invite)
+- [/map](Commands#map)
+- [/maptop](Commands#maptop)
+- [/mode](Commands#mode)
+- [/nocrouch](Commands#nocrouch)
+- [/pb](Commands#pb)
+- [/profile](Commands#profile)
+- [/random](Commands#random)
+- [/recent](Commands#recent)
+- [/report](Commands#report)
+- [/setsteam](Commands#setsteam)
+- [/top](Commands#top)
+- [/unfinished](Commands#unfinished)
+- [/wr](Commands#wr)
 
 # `/apistatus`
 
@@ -127,6 +129,12 @@ you click on one of the entries, it will load a help page specific to that comma
 
 ![help_dropdown](https://dawn.sh/schnosebot/help_dropdown.png)
 
+# `/invite`
+
+This command will send a link to invite the Bot to your server.
+
+![invite](https://dawn.sh/schnosebot/invite.png)
+
 # `/map`
 
 This command will fetch a bunch of useful information about a particular map. The information is a
@@ -211,6 +219,33 @@ You are required to specify a `map_name` and may also specify the following opti
 If the command is successful, the resulting output should look something like this:
 
 ![pb](https://dawn.sh/schnosebot/pb.png)
+
+# `/profile`
+
+This command will fetch a bunch of information about a player in a specific mode. This includes WR
+count, completion % and points. The data is fetched using the
+[GlobalAPI](https://kztimerglobal.com/swagger/index.html?urls.primaryName=V2),
+[n4vyn's](https://github.com/n4vyn) [KZ:GO API](https://kzgo.eu/) and my own
+[SchnoseAPI](https://github.com/AlphaKeks/SchnoseAPI). If anything is slightly off, I'm sorry.
+Getting 100% accurate data for everything is difficult, but if you know how to improve it, feel free
+to open a PR about it. You may specify the following parameters:
+
+- `player`: this can be any string. The bot will try its best to interpret it as something useful.
+  If you want to help it with that, specify one of the following:
+  - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
+  - a `Mention`, e.g. `@MyBestFriend`
+  - a player's name, e.g. `AlphaKeks`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+	database, see [`/setsteam`](commands#setsteam).
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+
+If the command is successful, the resulting output should look something like this:
+
+![profile](https://dawn.sh/schnosebot/profile.png)
 
 # `/random`
 
