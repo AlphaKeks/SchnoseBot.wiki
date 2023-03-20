@@ -27,4 +27,4 @@ This command will give you some information about the [GlobalAPI]()'s current st
 and displays different messages depending on the current stats. If everything is fine, it should
 look something like this:
 
-![apistatus]()
+![apistatus](https://dawn.sh/schnosebot/apistatus.png)
