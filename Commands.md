@@ -55,8 +55,8 @@ a `map_name` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, the command will fail. To save a mode preference in the database, see
-	[`/mode`](commands#mode).
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
 - `player`: this can be any string. The bot will try its best to interpret it as something useful.
   If you want to help it with that, specify one of the following:
   - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
