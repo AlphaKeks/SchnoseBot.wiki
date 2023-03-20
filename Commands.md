@@ -152,3 +152,14 @@ particular map. You are required to specify a `map_name` and may also specify th
 If the command is successful, the resulting output should look something like this:
 
 ![maptop](https://dawn.sh/schnosebot/maptop.png)
+
+# `/mode`
+
+This command will save your mode preference in its database for later use. Since many commands have
+a `mode` parameter you probably don't want to specify that over and over again. Instead you can use
+this command and the bot will remember your choice in the future. You can also clear your preference
+if you want to.
+
+![mode](https://dawn.sh/schnosebot/mode.png)
+
+![mode_chosen](https://dawn.sh/schnosebot/mode_chosen.png)
