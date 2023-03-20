@@ -244,7 +244,7 @@ If the command is successful, the resulting output should look something like th
 This command will open a pop-up where you can submit bug reports / suggestions for the bot (in case
 you don't like GitHub issues). The information you put in there will be sent to a channel that can
 be specified in the bot's config file. If you use my instance of the bot, that channel is a private
-channel on my Discord server that only I have access to.
+channel on my Discord server that only I and a few admins have access to.
 
 ![report_prompt](https://dawn.sh/schnosebot/report_prompt.png)
 
