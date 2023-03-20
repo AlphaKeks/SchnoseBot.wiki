@@ -249,3 +249,15 @@ channel on my Discord server that only I and a few admins have access to.
 ![report_prompt](https://dawn.sh/schnosebot/report_prompt.png)
 
 ![report_result](https://dawn.sh/schnosebot/report_result.png)
+
+# `/setsteam`
+
+This command will save your `SteamID` in its database for later use. Since many commands have
+a `player` parameter you probably don't want to specify that over and over again. Instead you can use
+this command and the bot will remember your choice in the future.
+
+If the command is successful, the resulting output should look something like this:
+
+![setsteam_prompt](https://dawn.sh/schnosebot/setsteam_prompt.png)
+
+![setsteam_result](https://dawn.sh/schnosebot/setsteam_result.png)
