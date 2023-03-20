@@ -136,3 +136,19 @@ combination of the [GlobalAPI](https://kztimerglobal.com/swagger/index.html?urls
 report it.
 
 ![map](https://dawn.sh/schnosebot/map.png)
+
+# `/maptop`
+
+This command will fetch the top 100 (or less, if there are less than 100 completions) records on a
+particular map. You are required to specify a `map_name` and may also specify the following options:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+- `runtype`: `TP` / `PRO`
+  - If you don't specify this, the bot will default to `PRO`.
+
+If the command is successful, the resulting output should look something like this:
+
+![maptop](https://dawn.sh/schnosebot/maptop.png)
