@@ -103,3 +103,17 @@ This command will fetch the world record on a particular bonus. You are required
 If the command is successful, the resulting output should look something like this:
 
 ![bwr](https://dawn.sh/schnosebot/bwr.png)
+
+# `/db`
+
+This command will show you all the information that the bot has saved about your account in its
+database. You may specify a `public` option that determines whether other people will be able to see
+the bot's response or not.
+
+With `public` turned off:
+
+![db_private](https://dawn.sh/schnosebot/db_private.png)
+
+With `public` turned on:
+
+![db_public](https://dawn.sh/schnosebot/db_public.png)
