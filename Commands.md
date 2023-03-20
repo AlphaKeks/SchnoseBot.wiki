@@ -261,3 +261,18 @@ If the command is successful, the resulting output should look something like th
 ![setsteam_prompt](https://dawn.sh/schnosebot/setsteam_prompt.png)
 
 ![setsteam_result](https://dawn.sh/schnosebot/setsteam_result.png)
+
+# `/top`
+
+This command will fetch the top 100 world record holders. You may specify the following options:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+- `runtype`: `TP` / `PRO`
+  - If you don't specify this, the bot will default to `PRO`.
+
+If the command is successful, the resulting output should look something like this:
+
+![top](https://dawn.sh/schnosebot/top.png)
