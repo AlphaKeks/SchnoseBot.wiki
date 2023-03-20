@@ -2,6 +2,18 @@
 
 > For an overview of all available commands see [this section](Commands).
 
+## The `map_name` parameter
+
+This parameter exists on a lot of commands (e.g. [`/map`](Commands#map)). On each of those commands
+the bot will give you autocompletion for all map names. Due to Discord limitations it can only show
+up to 25 entries at a time though. When you start typing, the bot will fuzzy search the map list
+using your input (this is case-insensitive). "Fuzzy search" means you can leave characters out while
+typing; `lnHRdr` will lead to `kz_lionharder` being selected. If you type random garbage that
+doesn't match anything, the bot will return an error. The autocompletion seems pretty slow, but I
+still think it's a nice feature. I measured it, and the actual selection / search only takes about 1
+millisecond. Discord's slow frontend and the fact that all communication happens over network makes
+it pretty slow unfortunately.
+
 ## The `Target` type
 
 Internally the bot uses a `Target` type for parsing `player` parameters. Since all the bot needs is
