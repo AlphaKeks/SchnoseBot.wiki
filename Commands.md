@@ -87,3 +87,19 @@ options:
 If the command is successful, the resulting output should look something like this:
 
 ![btop](https://dawn.sh/schnosebot/btop.png)
+
+# `/bwr`
+
+This command will fetch the world record on a particular bonus. You are required to specify a
+`map_name` and may also specify the following options:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+- `course`: this can be any integer between 1-255.
+  - If you either don't specify this, or put in `0`, the bot will default to `1`.
+
+If the command is successful, the resulting output should look something like this:
+
+![bwr](https://dawn.sh/schnosebot/bwr.png)
