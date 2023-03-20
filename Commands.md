@@ -40,8 +40,8 @@ options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
 - `course`: this can be any integer between 1-255.
@@ -58,16 +58,16 @@ a `map_name` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `player`: this can be any string. The bot will try its best to interpret it as something useful.
   If you want to help it with that, specify one of the following:
   - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
   - a `Mention`, e.g. `@MyBestFriend`
   - a player's name, e.g. `AlphaKeks`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
-	database, see [`/setsteam`](commands#setsteam).
+    one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+    database, see [`/setsteam`](commands#setsteam).
 - `course`: this can be any integer between 1-255.
   - If you either don't specify this, or put in `0`, the bot will default to `1`.
 
@@ -82,8 +82,8 @@ options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
 
@@ -98,8 +98,8 @@ This command will fetch the world record on a particular bonus. You are required
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `course`: this can be any integer between 1-255.
   - If you either don't specify this, or put in `0`, the bot will default to `1`.
 
@@ -155,8 +155,8 @@ particular map. You are required to specify a `map_name` and may also specify th
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
 
@@ -206,16 +206,16 @@ You are required to specify a `map_name` and may also specify the following opti
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `player`: this can be any string. The bot will try its best to interpret it as something useful.
   If you want to help it with that, specify one of the following:
   - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
   - a `Mention`, e.g. `@MyBestFriend`
   - a player's name, e.g. `AlphaKeks`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
-	database, see [`/setsteam`](commands#setsteam).
+    one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+    database, see [`/setsteam`](commands#setsteam).
 
 If the command is successful, the resulting output should look something like this:
 
@@ -237,12 +237,12 @@ to open a PR about it. You may specify the following parameters:
   - a `Mention`, e.g. `@MyBestFriend`
   - a player's name, e.g. `AlphaKeks`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
-	database, see [`/setsteam`](commands#setsteam).
+    one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+    database, see [`/setsteam`](commands#setsteam).
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 
 If the command is successful, the resulting output should look something like this:
 
@@ -268,8 +268,8 @@ to interpret it as something useful. If you want to help it with that, specify o
   - a `Mention`, e.g. `@MyBestFriend`
   - a player's name, e.g. `AlphaKeks`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
-	database, see [`/setsteam`](commands#setsteam).
+    one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+    database, see [`/setsteam`](commands#setsteam).
 
 If the command is successful, the resulting output should look something like this:
 
@@ -304,8 +304,8 @@ This command will fetch the top 100 world record holders. You may specify the fo
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
 
@@ -320,8 +320,8 @@ the following parameters:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
 - `tier`: any number from 1-7
@@ -332,8 +332,8 @@ the following parameters:
   - a `Mention`, e.g. `@MyBestFriend`
   - a player's name, e.g. `AlphaKeks`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
-	database, see [`/setsteam`](commands#setsteam).
+    one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+    database, see [`/setsteam`](commands#setsteam).
 
 If the command is successful, the resulting output should look something like this:
 
@@ -346,8 +346,8 @@ This command will fetch the world record on a particular map. You are required t
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, or you don't have a mode preference set, the command will fail. To save a mode preference
-	in the database, see [`/mode`](commands#mode).
+    one, or you don't have a mode preference set, the command will fail. To save a mode preference
+    in the database, see [`/mode`](commands#mode).
 
 If the command is successful, the resulting output should look something like this:
 
