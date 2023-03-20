@@ -1,1 +1,3 @@
-Welcome to the SchnoseBot wiki!
+# SchnoseBot Wiki
+
+- For an overview of all available commands see [this section](Commands).
