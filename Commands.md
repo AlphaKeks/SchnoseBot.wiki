@@ -2,23 +2,23 @@
 
 - [/apistatus](commands#apistatus)
 - [/bmaptop](commands#bmaptop)
-- [/bpb]()
-- [/btop]()
-- [/bwr]()
-- [/db]()
-- [/help]()
-- [/map]()
-- [/maptop]()
-- [/mode]()
-- [/nocrouch]()
-- [/pb]()
-- [/random]()
-- [/recent]()
-- [/report]()
-- [/setsteam]()
-- [/top]()
-- [/unfinished]()
-- [/wr]()
+- [/bpb](commands#bpb)
+- [/btop](commands#btop)
+- [/bwr](commands#bwr)
+- [/db](commands#db)
+- [/help](commands#help)
+- [/map](commands#map)
+- [/maptop](commands#maptop)
+- [/mode](commands#mode)
+- [/nocrouch](commands#nocrouch)
+- [/pb](commands#pb)
+- [/random](commands#random)
+- [/recent](commands#recent)
+- [/report](commands#report)
+- [/setsteam](commands#setsteam)
+- [/top](commands#top)
+- [/unfinished](commands#unfinished)
+- [/wr](commands#wr)
 
 # `/apistatus`
 
@@ -37,8 +37,8 @@ options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
-	one, the command will fail. To save a mode preference in the database, see
-	[`/mode`](commands#mode).
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
 - `course`: this can be any integer between 1-255.
@@ -47,3 +47,27 @@ options:
 If the command is successful, the resulting output should look something like this:
 
 ![bmaptop](https://dawn.sh/schnosebot/bmaptop.png)
+
+# `/bpb`
+
+This command will fetch a player's personal best on a particular bonus. You are required to specify
+a `map_name` and may also specify the following options:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, the command will fail. To save a mode preference in the database, see
+	[`/mode`](commands#mode).
+- `player`: this can be any string. The bot will try its best to interpret it as something useful.
+  If you want to help it with that, specify one of the following:
+  - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
+  - a `Mention`, e.g. `@MyBestFriend`
+  - a player's name, e.g. `AlphaKeks`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+	database, see [`/setsteam`](commands#setsteam).
+- `course`: this can be any integer between 1-255.
+  - If you either don't specify this, or put in `0`, the bot will default to `1`.
+
+If the command is successful, the resulting output should look something like this:
+
+![bpb](https://dawn.sh/schnosebot/bpb.png)
