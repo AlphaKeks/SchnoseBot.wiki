@@ -135,6 +135,8 @@ combination of the [GlobalAPI](https://kztimerglobal.com/swagger/index.html?urls
 [SchnoseAPI](https://github.com/AlphaKeks/SchnoseAPI). If anything seems incorrect, feel free to
 report it.
 
+If the command is successful, the resulting output should look something like this:
+
 ![map](https://dawn.sh/schnosebot/map.png)
 
 # `/maptop`
@@ -160,6 +162,8 @@ a `mode` parameter you probably don't want to specify that over and over again. 
 this command and the bot will remember your choice in the future. You can also clear your preference
 if you want to.
 
+If the command is successful, the resulting output should look something like this:
+
 ![mode](https://dawn.sh/schnosebot/mode.png)
 
 ![mode_chosen](https://dawn.sh/schnosebot/mode_chosen.png)
@@ -178,6 +182,41 @@ your `max` speed and dividie it by the tickrate to get the distance for each tic
 by 4 to make up for the 4 lost ticks of airtime. All of this assumes that you didn't have any loss
 on your last strafe and went perfectly straight (perfect airpath).
 
+If the command is successful, the resulting output should look something like this:
+
 ![nocrouch_prompt](https://dawn.sh/schnosebot/nocrouch_prompt.png)
 
 ![nocrouch_result](https://dawn.sh/schnosebot/nocrouch_result.png)
+
+# `/pb`
+
+This command will fetch a player's personal best on a particular map. If there is a global replay
+available for any of your runs, the bot will attach some links for watching it online with
+[GC's replay viewer](https://github.com/GameChaos/GlobalReplays) as well as downloading the file.
+You are required to specify a `map_name` and may also specify the following options:
+
+- `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a mode preference set, the command will fail. To save a mode preference
+	in the database, see [`/mode`](commands#mode).
+- `player`: this can be any string. The bot will try its best to interpret it as something useful.
+  If you want to help it with that, specify one of the following:
+  - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
+  - a `Mention`, e.g. `@MyBestFriend`
+  - a player's name, e.g. `AlphaKeks`
+  - If you don't specify this, the bot will search the database for your UserID. If it can't find
+	one, or you don't have a SteamID set, the command will fail. To save a mode preference in the
+	database, see [`/setsteam`](commands#setsteam).
+
+If the command is successful, the resulting output should look something like this:
+
+![pb](https://dawn.sh/schnosebot/pb.png)
+
+# `/random`
+
+This command will simply select a random map from the global map pool. You may specify a `tier` if
+you want to.
+
+If the command is successful, the resulting output should look something like this:
+
+![random](https://dawn.sh/schnosebot/random.png)
