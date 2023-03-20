@@ -22,4 +22,9 @@
 
 # `/apistatus`
 
-Some description of `/apistatus`
+This command will give you some information about the [GlobalAPI]()'s current status. It uses
+[this website](https://health.global-api.com/endpoints/_globalapi) for fetching that information
+and displays different messages depending on the current stats. If everything is fine, it should
+look something like this:
+
+![apistatus]()
