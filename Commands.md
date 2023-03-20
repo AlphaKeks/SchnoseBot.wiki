@@ -238,3 +238,14 @@ to interpret it as something useful. If you want to help it with that, specify o
 If the command is successful, the resulting output should look something like this:
 
 ![recent](https://dawn.sh/schnosebot/recent.png)
+
+# `/report`
+
+This command will open a pop-up where you can submit bug reports / suggestions for the bot (in case
+you don't like GitHub issues). The information you put in there will be sent to a channel that can
+be specified in the bot's config file. If you use my instance of the bot, that channel is a private
+channel on my Discord server that only I have access to.
+
+![report_prompt](https://dawn.sh/schnosebot/report_prompt.png)
+
+![report_result](https://dawn.sh/schnosebot/report_result.png)
