@@ -33,5 +33,6 @@ most accurate method.
 If we only got a name, we will take that for making requests, although it might lead to unexpected
 results (imagine a different player with a similar name).
 <br>
+<br>
 If you are interested in the actual implementation for this, look at the `target.rs` file in the
 root of the project.
