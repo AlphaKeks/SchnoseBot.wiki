@@ -2,7 +2,7 @@
 
 > For an overview of all available commands see [this section](Commands).
 
-## The `map_name` parameter
+## The `map` parameter
 
 This parameter exists on a lot of commands (e.g. [`/map`](Commands#map)). On each of those commands
 the bot will give you autocompletion for all map names. Due to Discord limitations it can only show

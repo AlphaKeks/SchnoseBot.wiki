@@ -35,7 +35,7 @@ it should look something like this:
 # `/bmaptop`
 
 This command will fetch the top 100 (or less, if there are less than 100 completions) records on a
-particular bonus. You are required to specify a `map_name` and may also specify the following
+particular bonus. You are required to specify a `map` and may also specify the following
 options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
@@ -54,7 +54,7 @@ If the command is successful, the resulting output should look something like th
 # `/bpb`
 
 This command will fetch a player's personal best on a particular bonus. You are required to specify
-a `map_name` and may also specify the following options:
+a `map` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
@@ -94,7 +94,7 @@ If the command is successful, the resulting output should look something like th
 # `/bwr`
 
 This command will fetch the world record on a particular bonus. You are required to specify a
-`map_name` and may also specify the following options:
+`map` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
@@ -151,7 +151,7 @@ If the command is successful, the resulting output should look something like th
 # `/maptop`
 
 This command will fetch the top 100 (or less, if there are less than 100 completions) records on a
-particular map. You are required to specify a `map_name` and may also specify the following options:
+particular map. You are required to specify a `map` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
@@ -202,7 +202,7 @@ If the command is successful, the resulting output should look something like th
 This command will fetch a player's personal best on a particular map. If there is a global replay
 available for any of your runs, the bot will attach some links for watching it online with
 [GC's replay viewer](https://github.com/GameChaos/GlobalReplays) as well as downloading the file.
-You are required to specify a `map_name` and may also specify the following options:
+You are required to specify a `map` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
@@ -324,8 +324,7 @@ the following parameters:
     in the database, see [`/mode`](commands#mode).
 - `runtype`: `TP` / `PRO`
   - If you don't specify this, the bot will default to `PRO`.
-- `tier`: any number from 1-7
-  - If you don't specify this, the bot will fetch maps for all tiers.
+- `tier`: If you don't specify this, the bot will fetch maps for all tiers.
 - `player`: this can be any string. The bot will try its best to interpret it as something useful.
   If you want to help it with that, specify one of the following:
   - a `SteamID`, e.g. `STEAM_1:1:161178172`, `U:1:322356345` or `76561198282622073`
@@ -342,7 +341,7 @@ If the command is successful, the resulting output should look something like th
 # `/wr`
 
 This command will fetch the world record on a particular map. You are required to specify a
-`map_name` and may also specify the following options:
+`map` and may also specify the following options:
 
 - `mode`: `KZTimer` / `SimpleKZ` / `Vanilla`
   - If you don't specify this, the bot will search the database for your UserID. If it can't find
